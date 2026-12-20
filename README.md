@@ -6,11 +6,13 @@ This repository distributes official installers. The model below describes the n
 
 | Platform | Download | What is included |
 | --- | --- | --- |
-| Windows | [Microsoft Store](https://apps.microsoft.com/detail/9N3DJZMN7X0K) | Free download. FREE allows one concurrent SSH session. An optional one-time PRO purchase for unlimited concurrent sessions is planned in the app. No subscription. |
+| Windows | [Microsoft Store](https://apps.microsoft.com/detail/9N3DJZMN7X0K) | Free download. FREE allows one saved SSH profile and one active session. A one-time in-app purchase of PRO is planned to remove both limits permanently. No subscription. |
 | macOS | [DMG for Apple Silicon or Intel](https://github.com/blogwebpl/td-terminal-releases/releases/latest) | Full free BETA with unlimited sessions. Separate FREE and PRO editions are planned for the Mac App Store. |
 | Linux x86_64 | [DEB or AppImage](https://github.com/blogwebpl/td-terminal-releases/releases/latest) | All features and unlimited sessions, free forever. |
 
-Saved profiles are unlimited. SFTP channels and tunnels within a session do not use additional slots. The stores have separate entitlements. Distribution of installers does not grant a licence to the application source.
+If you already have multiple profiles, Windows FREE shows only the first profile in the list. The others stay in your local vault and reappear when you buy or restore PRO. Adding another profile requires PRO. macOS BETA and Linux have no profile limit.
+
+SFTP channels and tunnels within a session do not use additional slots. The stores have separate entitlements. Distribution of installers does not grant a licence to the application source.
 
 ## Pobieranie po polsku
 
@@ -18,11 +20,13 @@ Saved profiles are unlimited. SFTP channels and tunnels within a session do not 
 
 Nowy model dotyczy przygotowywanego wydania. Instalatory do 0.2.32 włącznie mogą działać na wcześniejszych zasadach.
 
-- Windows jest dostępny w [Microsoft Store](https://apps.microsoft.com/detail/9N3DJZMN7X0K). Bezpłatny FREE pozwala na jedną aktywną sesję. Planowany PRO zniesie limit za jednorazową opłatą, bez abonamentu.
+- Windows jest dostępny w [Microsoft Store](https://apps.microsoft.com/detail/9N3DJZMN7X0K). W bezpłatnej wersji FREE możesz zapisać jeden profil SSH i mieć jedną aktywną sesję. Planowany zakup PRO w aplikacji zniesie oba limity na stałe za jednorazową opłatą, bez abonamentu.
 - macOS BETA jest bezpłatna i nie ogranicza sesji. W [wydaniach](https://github.com/blogwebpl/td-terminal-releases/releases/latest) dostępne są pliki DMG dla Apple Silicon (`arm64`) i Intel (`x64`). Przyszłe zakupy w Mac App Store będą odrębne.
 - Linux pozostaje bezpłatny na zawsze, ze wszystkimi funkcjami i bez limitu sesji. Dostępne są DEB i AppImage dla x86_64.
 
-Każda edycja pozwala zapisywać dowolną liczbę profili. Kanały SFTP i tunele w tej samej sesji nie zajmują kolejnych miejsc. Bezpłatna dystrybucja nie oznacza udostępnienia kodu źródłowego aplikacji.
+Jeśli masz już więcej zapisanych profili, Windows FREE pokazuje tylko pierwszy profil na liście. Pozostałe profile są przechowywane w lokalnym sejfie i znów będą widoczne po zakupie lub przywróceniu PRO. Dodanie kolejnego profilu wymaga PRO. W macOS BETA i Linuksie liczba profili jest dowolna.
+
+Kanały SFTP i tunele w tej samej sesji nie zajmują kolejnych miejsc. Bezpłatna dystrybucja nie oznacza udostępnienia kodu źródłowego aplikacji.
 
 ## Verify the downloads
 
