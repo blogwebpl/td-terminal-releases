@@ -1,0 +1,8 @@
+/review/
+*.deb
+*.dmg
+*.AppImage
+*.exe
+*.msix
+*.appx
+SHA256SUMS-*.txt
