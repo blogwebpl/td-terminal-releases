@@ -2,15 +2,15 @@
 
 [Website and FAQ](https://tdterminal.eu/?lang=en) · [Microsoft Store](https://apps.microsoft.com/detail/9N3DJZMN7X0K) · [GitHub releases](https://github.com/blogwebpl/td-terminal-releases/releases)
 
-[TD Terminal 0.2.33 for Windows](https://apps.microsoft.com/detail/9N3DJZMN7X0K) is available from Microsoft Store. The current macOS and Linux downloads are version 0.2.32, which still limits saved servers, sessions, SFTP and tunnels. The full macOS beta and the unlimited Linux edition are in preparation. See the [platform comparison](https://tdterminal.eu/?lang=en#download).
+TD Terminal 0.2.33 is available for Windows, macOS and Linux. [Compare editions](https://tdterminal.eu/?lang=en#download).
 
 | Platform | Download | What is included |
 | --- | --- | --- |
 | Windows 0.2.33 | [Microsoft Store](https://apps.microsoft.com/detail/9N3DJZMN7X0K) | Free download. FREE allows one saved SSH profile and one active session. Buy PRO once in the app through Microsoft Store to remove both limits permanently. No subscription. |
-| macOS | [DMG for Apple Silicon or Intel](https://github.com/blogwebpl/td-terminal-releases/releases/latest) | The upcoming free BETA will include all features and unlimited sessions. FREE and PRO are planned for a later Mac App Store release. |
-| Linux x86_64 | [DEB or AppImage](https://github.com/blogwebpl/td-terminal-releases/releases/latest) | The upcoming edition will include all features and unlimited sessions, free forever. |
+| macOS 12+ | [Apple Silicon](https://github.com/blogwebpl/td-terminal-releases/releases/download/v0.2.33/TD.Terminal-0.2.33-mac-arm64.dmg) · [Intel](https://github.com/blogwebpl/td-terminal-releases/releases/download/v0.2.33/TD.Terminal-0.2.33-mac-x64.dmg) | The free beta includes all features with unlimited saved servers and simultaneous connections. It has no scheduled expiry date. |
+| Linux x86_64 | [DEB](https://github.com/blogwebpl/td-terminal-releases/releases/download/v0.2.33/TD.Terminal-0.2.33-linux-amd64.deb) · [AppImage](https://github.com/blogwebpl/td-terminal-releases/releases/download/v0.2.33/TD.Terminal-0.2.33-linux-x86_64.AppImage) | All features are free permanently, with unlimited saved servers and simultaneous connections. |
 
-If you already have multiple profiles, Windows FREE shows only the first profile in the list. The others stay in your local vault and reappear when you buy or restore PRO. Adding another profile requires PRO. The upcoming macOS BETA and Linux builds will not limit the number of profiles.
+If you already have multiple profiles, Windows FREE shows only the first profile in the list. The others stay in your local vault and reappear when you buy or restore PRO. Adding another profile requires PRO.
 
 In Windows 0.2.33, SFTP channels and tunnels within a session do not use additional slots. The stores have separate entitlements. Distribution of installers does not grant a licence to the application source.
 
@@ -18,13 +18,13 @@ In Windows 0.2.33, SFTP channels and tunnels within a session do not use additio
 
 [Strona, porównanie i FAQ](https://tdterminal.eu/pl/#download) · [Regulamin](https://tdterminal.eu/pl/terms/) · [Prywatność](https://tdterminal.eu/pl/privacy-policy/)
 
-TD Terminal 0.2.33 dla Windows jest dostępna w Microsoft Store. Instalatory macOS i Linuksa nadal zawierają wersję 0.2.32 z ograniczeniami zapisu serwerów, sesji, SFTP i tuneli. Pełna beta dla macOS oraz Linux bez ograniczeń są w przygotowaniu.
+TD Terminal 0.2.33 jest dostępny na Windows, macOS i Linuksa. [Porównaj wersje](https://tdterminal.eu/pl/#download).
 
 - TD Terminal dla Windows pobierzesz bezpłatnie z [Microsoft Store](https://apps.microsoft.com/detail/9N3DJZMN7X0K). W wersji FREE możesz zapisać jeden profil SSH i mieć jedną aktywną sesję. Jednorazowy zakup PRO w aplikacji przez Microsoft Store znosi oba limity na stałe, bez abonamentu.
-- Przygotowywana wersja macOS BETA będzie bezpłatna i pozwoli na dowolną liczbę sesji. W [wydaniach](https://github.com/blogwebpl/td-terminal-releases/releases/latest) dostępne są pliki DMG dla Apple Silicon (`arm64`) i Intel (`x64`). Przyszłe zakupy w Mac App Store będą odrębne.
-- Przygotowywana wersja dla Linuksa będzie bezpłatna na zawsze, ze wszystkimi funkcjami i bez limitu sesji. Dostępne są DEB i AppImage dla x86_64.
+- **macOS 12 lub nowszy** · [Apple Silicon](https://github.com/blogwebpl/td-terminal-releases/releases/download/v0.2.33/TD.Terminal-0.2.33-mac-arm64.dmg) · [Intel](https://github.com/blogwebpl/td-terminal-releases/releases/download/v0.2.33/TD.Terminal-0.2.33-mac-x64.dmg). Bezpłatna beta zawiera wszystkie funkcje. Nie ma ustalonej daty zakończenia ani limitu zapisanych serwerów i jednoczesnych połączeń.
+- **Linux x86_64** · [DEB](https://github.com/blogwebpl/td-terminal-releases/releases/download/v0.2.33/TD.Terminal-0.2.33-linux-amd64.deb) · [AppImage](https://github.com/blogwebpl/td-terminal-releases/releases/download/v0.2.33/TD.Terminal-0.2.33-linux-x86_64.AppImage). Wszystkie funkcje są darmowe na stałe, bez limitu zapisanych serwerów i jednoczesnych połączeń.
 
-Jeśli masz już więcej zapisanych profili, Windows FREE pokazuje tylko pierwszy profil na liście. Pozostałe profile są przechowywane w lokalnym sejfie i znów będą widoczne po zakupie lub przywróceniu PRO. Dodanie kolejnego profilu wymaga PRO. Przygotowywane wydania na macOS i Linuksa pozwolą zapisać dowolną liczbę profili.
+Jeśli masz już więcej zapisanych profili, Windows FREE pokazuje tylko pierwszy profil na liście. Pozostałe profile są przechowywane w lokalnym sejfie i znów będą widoczne po zakupie lub przywróceniu PRO. Dodanie kolejnego profilu wymaga PRO.
 
 W systemie Windows kanały SFTP i tunele w tej samej sesji nie zajmują kolejnych miejsc. Bezpłatna dystrybucja nie oznacza udostępnienia kodu źródłowego aplikacji.
 
