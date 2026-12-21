@@ -2,7 +2,7 @@
 
 [Website and FAQ](https://tdterminal.eu/?lang=en) · [Microsoft Store](https://apps.microsoft.com/detail/9N3DJZMN7X0K) · [GitHub releases](https://github.com/blogwebpl/td-terminal-releases/releases)
 
-TD Terminal 0.2.34 is available for macOS and Linux. Get the latest Windows version from Microsoft Store. [Compare editions](https://tdterminal.eu/?lang=en#download).
+TD Terminal 0.2.34 is available for Windows, macOS and Linux. [Compare editions](https://tdterminal.eu/?lang=en#download).
 
 | Platform | Download | What is included |
 | --- | --- | --- |
@@ -18,7 +18,7 @@ On Windows, SFTP channels and tunnels within a session do not use additional slo
 
 [Strona, porównanie i FAQ](https://tdterminal.eu/pl/#download) · [Regulamin](https://tdterminal.eu/pl/terms/) · [Prywatność](https://tdterminal.eu/pl/privacy-policy/)
 
-TD Terminal 0.2.34 jest dostępny na macOS i Linuksa. Najnowszą wersję dla Windows pobierzesz z Microsoft Store. [Porównaj wersje](https://tdterminal.eu/pl/#download).
+TD Terminal 0.2.34 jest dostępny dla systemów Windows, macOS i Linux. [Porównaj wersje](https://tdterminal.eu/pl/#download).
 
 - TD Terminal dla Windows pobierzesz bezpłatnie z [Microsoft Store](https://apps.microsoft.com/detail/9N3DJZMN7X0K). W wersji FREE możesz zapisać jeden profil SSH i mieć jedną aktywną sesję. Jednorazowy zakup PRO w aplikacji przez Microsoft Store znosi oba limity na stałe, bez abonamentu.
 - **macOS 12 lub nowszy** · [Apple Silicon](https://github.com/blogwebpl/td-terminal-releases/releases/download/v0.2.34/TD.Terminal-0.2.34-mac-arm64.dmg) · [Intel](https://github.com/blogwebpl/td-terminal-releases/releases/download/v0.2.34/TD.Terminal-0.2.34-mac-x64.dmg). Bezpłatna beta zawiera wszystkie funkcje. Nie ma ustalonej daty zakończenia ani limitu zapisanych serwerów i jednoczesnych połączeń.
